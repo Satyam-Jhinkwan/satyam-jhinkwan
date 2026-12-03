@@ -62,7 +62,7 @@ A university-focused marketplace designed to make it easier for students to buy,
 
 **Focus:** Full Stack Web Development • REST APIs • Authentication • Database Management
 
-> 🚧 Currently under development
+🔗 [Live Website](https://uni.rocks/marketplace)
 
 ---
 
